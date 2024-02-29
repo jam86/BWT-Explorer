@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bwt.bwtgui.LoadFastaController">
+   <children>
+      <ButtonBar layoutX="386.0" layoutY="346.0" prefHeight="40.0" prefWidth="200.0">
+        <buttons>
+          <Button cancelButton="true" mnemonicParsing="false" text="Cancel" onAction="#cancelAction" />
+            <Button defaultButton="true" mnemonicParsing="false" text="Ok" onAction="#submitAction" />
+        </buttons>
+      </ButtonBar>
+      <Label layoutX="14.0" layoutY="14.0" text="Loading from FASTA" />
+      <Label layoutX="14.0" layoutY="59.0" text="Label" fx:id="filenameLabel" />
+      <ComboBox layoutX="35.0" layoutY="176.0" prefHeight="24.0" prefWidth="531.0" fx:id="sequenceComboBox" />
+      <Label layoutX="35.0" layoutY="145.0" text="Sequence" />
+   </children>
+</AnchorPane>

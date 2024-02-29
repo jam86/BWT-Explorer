@@ -1,0 +1,35 @@
+.root{
+    -fx-font-family: monospace;
+}
+
+.button{
+}
+
+.anchorPane{
+    -fx-background-color: linear-gradient(to bottom right, #f2a, #f00, #f90, #f00, #f2a);
+}
+
+.tab{
+    -fx-background-color: #fde;
+}
+
+.label{
+    -fx-text-align: right;
+}
+
+#viewGrid{
+    -fx-background-color: #fde;
+}
+
+.bwtGridLabel{
+    -fx-padding: 2;
+    //-fx-background-color: #eee;
+}
+
+.HBox{
+}
+
+.directionArrow{
+    -fx-font-size: 14px;
+    -fx-padding: 2;
+}

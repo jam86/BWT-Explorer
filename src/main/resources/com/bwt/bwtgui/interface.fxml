@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="backBox" alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" pickOnBounds="false" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bwt.bwtgui.InterfaceController">
+    <children>
+        <MenuBar depthTest="ENABLE">
+            <menus>
+                <Menu mnemonicParsing="false" text="File">
+                    <items>
+                  <Menu mnemonicParsing="false" text="Load text">
+                    <items>
+                        <MenuItem mnemonicParsing="false" onAction="#changeInputText" text="As bytes" />
+                        <MenuItem mnemonicParsing="false" onAction="#loadFromFasta" text="From FASTA" />
+                    </items>
+                  </Menu>
+                        <MenuItem mnemonicParsing="false" onAction="#showLoadDataDialogue" text="Import" />
+                        <MenuItem mnemonicParsing="false" onAction="#saveData" text="Export" />
+                        <MenuItem mnemonicParsing="false" onAction="#saveDataCached" text="Export with transform cache" />
+                  <MenuItem mnemonicParsing="false" onAction="#quit" text="Quit" />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Edit">
+                    <items>
+                        <MenuItem mnemonicParsing="false" onAction="#initialiseNewTransform" text="New transform" />
+                        <MenuItem onAction="#addExhaustiveAlphabetOrderings" text="Add exhaustive orderings" />
+                        <MenuItem mnemonicParsing="false" onAction="#changeGridSize" text="Change grid size" />
+                        <Menu text="Order transforms">
+                            <MenuItem onAction="#orderTransformsByName" text="By name" />
+                            <MenuItem onAction="#orderTransformsByOrdering" text="By ordering" />
+                            <MenuItem onAction="#orderTransformsByNumberRuns" text="By number of runs" />
+                        </Menu>
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Help">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="About" onAction="#showAboutDialogue" />
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+        <ScrollPane fx:id="tabScroll" hbarPolicy="ALWAYS" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="700.0" minWidth="570.0" vbarPolicy="ALWAYS">
+            <content>
+                <BorderPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+                    <center>
+                        <HBox fx:id="backHBox" BorderPane.alignment="CENTER" />
+                    </center>
+                </BorderPane>
+            </content>
+        </ScrollPane>
+      <HBox>
+         <children>
+            <Label fx:id="mouseoverLabel" />
+         </children>
+      </HBox>
+    </children>
+</VBox>
