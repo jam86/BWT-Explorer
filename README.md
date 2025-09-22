@@ -6,8 +6,8 @@ A GUI for exploring the effects that changing the alphabet ordering has on the B
 
 ## Running the program
 
-The program is distributed as a collection of Java jar files and depends on Java 11+. The main executable is `BWT-GUI.jar`.
-The dependencies required to run on Linux, Mac, and Windows are distributed along with the program.
+The program is distributed as Java Source and depends on Java 11+. The main executable is `BWT-GUI.jar` once compiled.
+The dependencies required to run on Linux, Mac, and Windows are listed in the maven file.
 
 Run with `java -jar /path/to/BWT-GUI.jar`.
 
